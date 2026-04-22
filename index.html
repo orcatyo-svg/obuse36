@@ -1,0 +1,758 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>小布施三十六景</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@300;400;700;900&family=Noto+Sans+JP:wght@300;400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Hero Section -->
+  <header class="hero">
+    <div class="wave-top"></div>
+    <div class="hero-inner">
+      <div class="seal">
+        <span class="seal-kanji">北</span>
+      </div>
+      <p class="hero-subtitle-en">OBUSE THIRTY-SIX VIEWS</p>
+      <h1 class="hero-title">小布施三十六景</h1>
+      <p class="hero-tagline">葛飾北斎の魂宿る町より<br>三十六の邂逅を</p>
+      <div class="divider-wave"></div>
+      <p class="hero-desc">
+        北斎が晩年を過ごした信州小布施。<br>
+        その地に集いし三十六の対話——<br>
+        写真、映像、言葉によって紡がれる、現代の富嶽百景。
+      </p>
+
+      <div class="hero-preview">
+        <p class="hero-preview-label">収録済み対談より</p>
+        <div class="hero-preview-frame">
+          <img
+            src="img_preview_thumbnails.png"
+            alt="収録済み対談サムネイル — 第1組 日高健さん、第2組 竹内淳子さん、第3組 木下豊さん"
+            class="hero-preview-img"
+          >
+        </div>
+        <a class="hero-preview-cta" href="#gallery">三十六景をすべて見る ↓</a>
+      </div>
+    </div>
+    <div class="wave-bottom"></div>
+  </header>
+
+  <!-- Nav -->
+  <nav class="main-nav">
+    <div class="nav-inner">
+      <span class="nav-logo">小布施三十六景</span>
+      <ul class="nav-links">
+        <li><a href="#gallery">三十六景</a></li>
+        <li><a href="#about">この企てについて</a></li>
+        <li><a href="#hokusai">北斎と小布施</a></li>
+        <li><a href="#contact">問い合わせ</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- About Strip -->
+  <section class="about-strip" id="about">
+    <div class="about-inner">
+      <div class="about-text">
+        <h2 class="section-title">この企てについて</h2>
+        <p>
+          天保十四年（1843年）、八十四歳の葛飾北斎は小布施へと旅した。
+          高井鴻山の庇護のもと、祭屋台の天井画を描き、
+          岩松院の大間に「八方睨み鳳凰図」を遺した。
+        </p>
+        <p>
+          それから百八十余年。小布施は今なお、
+          人と人を引き合わせる磁場であり続ける。
+          『小布施三十六景』は、この地で生まれた三十六の対談を記録する試みである。
+        </p>
+      </div>
+      <div class="about-kamon">
+        <svg viewBox="0 0 200 200" class="kamon-svg">
+          <circle cx="100" cy="100" r="95" fill="none" stroke="#1a3a5c" stroke-width="3"/>
+          <circle cx="100" cy="100" r="80" fill="none" stroke="#1a3a5c" stroke-width="1"/>
+          <g transform="translate(100,100)">
+            <!-- Stylized wave / fuji shape -->
+            <path d="M-60,30 Q-30,-60 0,-50 Q30,-60 60,30 Q30,10 0,20 Q-30,10 -60,30Z"
+                  fill="#1a3a5c" opacity="0.8"/>
+            <path d="M-70,40 Q-35,-70 0,-60 Q35,-70 70,40"
+                  fill="none" stroke="#c8102e" stroke-width="2"/>
+            <circle cx="0" cy="-55" r="8" fill="#c8102e"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Grid -->
+  <section class="gallery" id="gallery">
+    <div class="gallery-header">
+      <div class="section-label">三十六景</div>
+      <h2 class="gallery-title">三十六の対話</h2>
+    </div>
+
+    <div class="grid-container">
+
+      <!-- Featured (景 01 - large) -->
+      <article class="card card--featured" data-kei="01">
+        <div class="card-media">
+          <div class="card-img card-img--placeholder">
+            <div class="placeholder-wave"></div>
+            <div class="card-number">一</div>
+          </div>
+          <div class="card-video-badge">▶ 映像あり</div>
+        </div>
+        <div class="card-body">
+          <span class="card-kei">第一景</span>
+          <h3 class="card-name">高山辰雄 × 田中泯</h3>
+          <p class="card-desc">
+            絵を描くことと踊ることのあいだに、なにが宿るのか。
+            北斎の天井画を仰ぎながら、二人の表現者が言葉を結ぶ。
+          </p>
+          <a class="card-link" href="#">この景を見る →</a>
+        </div>
+      </article>
+
+      <!-- Cards 02–36 -->
+      <article class="card" data-kei="02">
+        <div class="card-media">
+          <div class="card-img card-img--placeholder">
+            <div class="placeholder-wave"></div>
+            <div class="card-number">二</div>
+          </div>
+        </div>
+        <div class="card-body">
+          <span class="card-kei">第二景</span>
+          <h3 class="card-name">対談者名 × 対談者名</h3>
+          <p class="card-desc">対談のテーマや概要テキストがここに入ります。</p>
+          <a class="card-link" href="#">この景を見る →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kei="03">
+        <div class="card-media">
+          <div class="card-img">
+            <img src="img_03_mayor.jpg" alt="小布施町 大宮透町長" class="card-photo">
+          </div>
+          <div class="card-video-badge">▶ 映像あり</div>
+        </div>
+        <div class="card-body">
+          <span class="card-kei">第三景</span>
+          <h3 class="card-name">大宮透 小布施町長</h3>
+          <p class="card-desc">小布施町を率いる町長が語る、この町の過去・現在・未来。北斎のレガシーをいかに受け継ぎ、次代へと渡すか。</p>
+          <a class="card-link" href="#">この景を見る →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kei="04">
+        <div class="card-media">
+          <div class="card-img card-img--placeholder">
+            <div class="placeholder-wave"></div>
+            <div class="card-number">四</div>
+          </div>
+        </div>
+        <div class="card-body">
+          <span class="card-kei">第四景</span>
+          <h3 class="card-name">対談者名 × 対談者名</h3>
+          <p class="card-desc">対談のテーマや概要テキストがここに入ります。</p>
+          <a class="card-link" href="#">この景を見る →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kei="05">
+        <div class="card-media">
+          <div class="card-img card-img--placeholder">
+            <div class="placeholder-wave"></div>
+            <div class="card-number">五</div>
+          </div>
+          <div class="card-video-badge">▶ 映像あり</div>
+        </div>
+        <div class="card-body">
+          <span class="card-kei">第五景</span>
+          <h3 class="card-name">対談者名 × 対談者名</h3>
+          <p class="card-desc">対談のテーマや概要テキストがここに入ります。</p>
+          <a class="card-link" href="#">この景を見る →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kei="06">
+        <div class="card-media">
+          <div class="card-img card-img--placeholder">
+            <div class="placeholder-wave"></div>
+            <div class="card-number">六</div>
+          </div>
+        </div>
+        <div class="card-body">
+          <span class="card-kei">第六景</span>
+          <h3 class="card-name">対談者名 × 対談者名</h3>
+          <p class="card-desc">対談のテーマや概要テキストがここに入ります。</p>
+          <a class="card-link" href="#">この景を見る →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kei="07">
+        <div class="card-media">
+          <div class="card-img card-img--placeholder">
+            <div class="placeholder-wave"></div>
+            <div class="card-number">七</div>
+          </div>
+        </div>
+        <div class="card-body">
+          <span class="card-kei">第七景</span>
+          <h3 class="card-name">対談者名 × 対談者名</h3>
+          <p class="card-desc">対談のテーマや概要テキストがここに入ります。</p>
+          <a class="card-link" href="#">この景を見る →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kei="08">
+        <div class="card-media">
+          <div class="card-img card-img--placeholder">
+            <div class="placeholder-wave"></div>
+            <div class="card-number">八</div>
+          </div>
+          <div class="card-video-badge">▶ 映像あり</div>
+        </div>
+        <div class="card-body">
+          <span class="card-kei">第八景</span>
+          <h3 class="card-name">対談者名 × 対談者名</h3>
+          <p class="card-desc">対談のテーマや概要テキストがここに入ります。</p>
+          <a class="card-link" href="#">この景を見る →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kei="09">
+        <div class="card-media">
+          <div class="card-img card-img--placeholder">
+            <div class="placeholder-wave"></div>
+            <div class="card-number">九</div>
+          </div>
+        </div>
+        <div class="card-body">
+          <span class="card-kei">第九景</span>
+          <h3 class="card-name">対談者名 × 対談者名</h3>
+          <p class="card-desc">対談のテーマや概要テキストがここに入ります。</p>
+          <a class="card-link" href="#">この景を見る →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kei="10">
+        <div class="card-media">
+          <div class="card-img card-img--placeholder">
+            <div class="placeholder-wave"></div>
+            <div class="card-number">十</div>
+          </div>
+        </div>
+        <div class="card-body">
+          <span class="card-kei">第十景</span>
+          <h3 class="card-name">対談者名 × 対談者名</h3>
+          <p class="card-desc">対談のテーマや概要テキストがここに入ります。</p>
+          <a class="card-link" href="#">この景を見る →</a>
+        </div>
+      </article>
+
+      <!-- Interstitial Hokusai quote -->
+      <div class="grid-quote">
+        <blockquote>
+          <p>「九十歳になれば奥義を極め、<br>百歳にして神妙の域に達し、<br>百十歳にして一点一格も生けるがごとくならん」</p>
+          <cite>— 葛飾北斎</cite>
+        </blockquote>
+      </div>
+
+      <article class="card" data-kei="11">
+        <div class="card-media">
+          <div class="card-img card-img--placeholder">
+            <div class="placeholder-wave"></div>
+            <div class="card-number">十一</div>
+          </div>
+        </div>
+        <div class="card-body">
+          <span class="card-kei">第十一景</span>
+          <h3 class="card-name">対談者名 × 対談者名</h3>
+          <p class="card-desc">対談のテーマや概要テキストがここに入ります。</p>
+          <a class="card-link" href="#">この景を見る →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kei="12">
+        <div class="card-media">
+          <div class="card-img card-img--placeholder">
+            <div class="placeholder-wave"></div>
+            <div class="card-number">十二</div>
+          </div>
+          <div class="card-video-badge">▶ 映像あり</div>
+        </div>
+        <div class="card-body">
+          <span class="card-kei">第十二景</span>
+          <h3 class="card-name">対談者名 × 対談者名</h3>
+          <p class="card-desc">対談のテーマや概要テキストがここに入ります。</p>
+          <a class="card-link" href="#">この景を見る →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kei="13">
+        <div class="card-media">
+          <div class="card-img card-img--placeholder">
+            <div class="placeholder-wave"></div>
+            <div class="card-number">十三</div>
+          </div>
+        </div>
+        <div class="card-body">
+          <span class="card-kei">第十三景</span>
+          <h3 class="card-name">対談者名 × 対談者名</h3>
+          <p class="card-desc">対談のテーマや概要テキストがここに入ります。</p>
+          <a class="card-link" href="#">この景を見る →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kei="14">
+        <div class="card-media">
+          <div class="card-img card-img--placeholder">
+            <div class="placeholder-wave"></div>
+            <div class="card-number">十四</div>
+          </div>
+        </div>
+        <div class="card-body">
+          <span class="card-kei">第十四景</span>
+          <h3 class="card-name">対談者名 × 対談者名</h3>
+          <p class="card-desc">対談のテーマや概要テキストがここに入ります。</p>
+          <a class="card-link" href="#">この景を見る →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kei="15">
+        <div class="card-media">
+          <div class="card-img card-img--placeholder">
+            <div class="placeholder-wave"></div>
+            <div class="card-number">十五</div>
+          </div>
+        </div>
+        <div class="card-body">
+          <span class="card-kei">第十五景</span>
+          <h3 class="card-name">対談者名 × 対談者名</h3>
+          <p class="card-desc">対談のテーマや概要テキストがここに入ります。</p>
+          <a class="card-link" href="#">この景を見る →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kei="16">
+        <div class="card-media">
+          <div class="card-img card-img--placeholder">
+            <div class="placeholder-wave"></div>
+            <div class="card-number">十六</div>
+          </div>
+          <div class="card-video-badge">▶ 映像あり</div>
+        </div>
+        <div class="card-body">
+          <span class="card-kei">第十六景</span>
+          <h3 class="card-name">対談者名 × 対談者名</h3>
+          <p class="card-desc">対談のテーマや概要テキストがここに入ります。</p>
+          <a class="card-link" href="#">この景を見る →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kei="17">
+        <div class="card-media">
+          <div class="card-img card-img--placeholder">
+            <div class="placeholder-wave"></div>
+            <div class="card-number">十七</div>
+          </div>
+        </div>
+        <div class="card-body">
+          <span class="card-kei">第十七景</span>
+          <h3 class="card-name">対談者名 × 対談者名</h3>
+          <p class="card-desc">対談のテーマや概要テキストがここに入ります。</p>
+          <a class="card-link" href="#">この景を見る →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kei="18">
+        <div class="card-media">
+          <div class="card-img card-img--placeholder">
+            <div class="placeholder-wave"></div>
+            <div class="card-number">十八</div>
+          </div>
+        </div>
+        <div class="card-body">
+          <span class="card-kei">第十八景</span>
+          <h3 class="card-name">対談者名 × 対談者名</h3>
+          <p class="card-desc">対談のテーマや概要テキストがここに入ります。</p>
+          <a class="card-link" href="#">この景を見る →</a>
+        </div>
+      </article>
+
+      <!-- Second interstitial -->
+      <div class="grid-quote grid-quote--alt">
+        <blockquote>
+          <p>「画狂老人卍」<br>— 晩年の北斎が好んだ号</p>
+          <cite>小布施に宿した魂、今も此処に</cite>
+        </blockquote>
+      </div>
+
+      <article class="card" data-kei="19">
+        <div class="card-media">
+          <div class="card-img card-img--placeholder">
+            <div class="placeholder-wave"></div>
+            <div class="card-number">十九</div>
+          </div>
+        </div>
+        <div class="card-body">
+          <span class="card-kei">第十九景</span>
+          <h3 class="card-name">対談者名 × 対談者名</h3>
+          <p class="card-desc">対談のテーマや概要テキストがここに入ります。</p>
+          <a class="card-link" href="#">この景を見る →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kei="20">
+        <div class="card-media">
+          <div class="card-img card-img--placeholder">
+            <div class="placeholder-wave"></div>
+            <div class="card-number">二十</div>
+          </div>
+          <div class="card-video-badge">▶ 映像あり</div>
+        </div>
+        <div class="card-body">
+          <span class="card-kei">第二十景</span>
+          <h3 class="card-name">対談者名 × 対談者名</h3>
+          <p class="card-desc">対談のテーマや概要テキストがここに入ります。</p>
+          <a class="card-link" href="#">この景を見る →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kei="21">
+        <div class="card-media">
+          <div class="card-img card-img--placeholder">
+            <div class="placeholder-wave"></div>
+            <div class="card-number">廿一</div>
+          </div>
+        </div>
+        <div class="card-body">
+          <span class="card-kei">第二十一景</span>
+          <h3 class="card-name">対談者名 × 対談者名</h3>
+          <p class="card-desc">対談のテーマや概要テキストがここに入ります。</p>
+          <a class="card-link" href="#">この景を見る →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kei="22">
+        <div class="card-media">
+          <div class="card-img card-img--placeholder">
+            <div class="placeholder-wave"></div>
+            <div class="card-number">廿二</div>
+          </div>
+        </div>
+        <div class="card-body">
+          <span class="card-kei">第二十二景</span>
+          <h3 class="card-name">対談者名 × 対談者名</h3>
+          <p class="card-desc">対談のテーマや概要テキストがここに入ります。</p>
+          <a class="card-link" href="#">この景を見る →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kei="23">
+        <div class="card-media">
+          <div class="card-img card-img--placeholder">
+            <div class="placeholder-wave"></div>
+            <div class="card-number">廿三</div>
+          </div>
+        </div>
+        <div class="card-body">
+          <span class="card-kei">第二十三景</span>
+          <h3 class="card-name">対談者名 × 対談者名</h3>
+          <p class="card-desc">対談のテーマや概要テキストがここに入ります。</p>
+          <a class="card-link" href="#">この景を見る →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kei="24">
+        <div class="card-media">
+          <div class="card-img card-img--placeholder">
+            <div class="placeholder-wave"></div>
+            <div class="card-number">廿四</div>
+          </div>
+          <div class="card-video-badge">▶ 映像あり</div>
+        </div>
+        <div class="card-body">
+          <span class="card-kei">第二十四景</span>
+          <h3 class="card-name">対談者名 × 対談者名</h3>
+          <p class="card-desc">対談のテーマや概要テキストがここに入ります。</p>
+          <a class="card-link" href="#">この景を見る →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kei="25">
+        <div class="card-media">
+          <div class="card-img card-img--placeholder">
+            <div class="placeholder-wave"></div>
+            <div class="card-number">廿五</div>
+          </div>
+        </div>
+        <div class="card-body">
+          <span class="card-kei">第二十五景</span>
+          <h3 class="card-name">対談者名 × 対談者名</h3>
+          <p class="card-desc">対談のテーマや概要テキストがここに入ります。</p>
+          <a class="card-link" href="#">この景を見る →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kei="26">
+        <div class="card-media">
+          <div class="card-img card-img--placeholder">
+            <div class="placeholder-wave"></div>
+            <div class="card-number">廿六</div>
+          </div>
+        </div>
+        <div class="card-body">
+          <span class="card-kei">第二十六景</span>
+          <h3 class="card-name">対談者名 × 対談者名</h3>
+          <p class="card-desc">対談のテーマや概要テキストがここに入ります。</p>
+          <a class="card-link" href="#">この景を見る →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kei="27">
+        <div class="card-media">
+          <div class="card-img card-img--placeholder">
+            <div class="placeholder-wave"></div>
+            <div class="card-number">廿七</div>
+          </div>
+        </div>
+        <div class="card-body">
+          <span class="card-kei">第二十七景</span>
+          <h3 class="card-name">対談者名 × 対談者名</h3>
+          <p class="card-desc">対談のテーマや概要テキストがここに入ります。</p>
+          <a class="card-link" href="#">この景を見る →</a>
+        </div>
+      </article>
+
+      <!-- Third interstitial -->
+      <div class="grid-quote">
+        <blockquote>
+          <p>「富嶽三十六景」に倣い、<br>此処小布施に三十六の視座を据ゑる</p>
+          <cite>— 編者記</cite>
+        </blockquote>
+      </div>
+
+      <article class="card" data-kei="28">
+        <div class="card-media">
+          <div class="card-img card-img--placeholder">
+            <div class="placeholder-wave"></div>
+            <div class="card-number">廿八</div>
+          </div>
+          <div class="card-video-badge">▶ 映像あり</div>
+        </div>
+        <div class="card-body">
+          <span class="card-kei">第二十八景</span>
+          <h3 class="card-name">対談者名 × 対談者名</h3>
+          <p class="card-desc">対談のテーマや概要テキストがここに入ります。</p>
+          <a class="card-link" href="#">この景を見る →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kei="29">
+        <div class="card-media">
+          <div class="card-img card-img--placeholder">
+            <div class="placeholder-wave"></div>
+            <div class="card-number">廿九</div>
+          </div>
+        </div>
+        <div class="card-body">
+          <span class="card-kei">第二十九景</span>
+          <h3 class="card-name">対談者名 × 対談者名</h3>
+          <p class="card-desc">対談のテーマや概要テキストがここに入ります。</p>
+          <a class="card-link" href="#">この景を見る →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kei="30">
+        <div class="card-media">
+          <div class="card-img card-img--placeholder">
+            <div class="placeholder-wave"></div>
+            <div class="card-number">三十</div>
+          </div>
+        </div>
+        <div class="card-body">
+          <span class="card-kei">第三十景</span>
+          <h3 class="card-name">対談者名 × 対談者名</h3>
+          <p class="card-desc">対談のテーマや概要テキストがここに入ります。</p>
+          <a class="card-link" href="#">この景を見る →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kei="31">
+        <div class="card-media">
+          <div class="card-img card-img--placeholder">
+            <div class="placeholder-wave"></div>
+            <div class="card-number">三十一</div>
+          </div>
+        </div>
+        <div class="card-body">
+          <span class="card-kei">第三十一景</span>
+          <h3 class="card-name">対談者名 × 対談者名</h3>
+          <p class="card-desc">対談のテーマや概要テキストがここに入ります。</p>
+          <a class="card-link" href="#">この景を見る →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kei="32">
+        <div class="card-media">
+          <div class="card-img card-img--placeholder">
+            <div class="placeholder-wave"></div>
+            <div class="card-number">三十二</div>
+          </div>
+          <div class="card-video-badge">▶ 映像あり</div>
+        </div>
+        <div class="card-body">
+          <span class="card-kei">第三十二景</span>
+          <h3 class="card-name">対談者名 × 対談者名</h3>
+          <p class="card-desc">対談のテーマや概要テキストがここに入ります。</p>
+          <a class="card-link" href="#">この景を見る →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kei="33">
+        <div class="card-media">
+          <div class="card-img card-img--placeholder">
+            <div class="placeholder-wave"></div>
+            <div class="card-number">三十三</div>
+          </div>
+        </div>
+        <div class="card-body">
+          <span class="card-kei">第三十三景</span>
+          <h3 class="card-name">対談者名 × 対談者名</h3>
+          <p class="card-desc">対談のテーマや概要テキストがここに入ります。</p>
+          <a class="card-link" href="#">この景を見る →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kei="34">
+        <div class="card-media">
+          <div class="card-img card-img--placeholder">
+            <div class="placeholder-wave"></div>
+            <div class="card-number">三十四</div>
+          </div>
+        </div>
+        <div class="card-body">
+          <span class="card-kei">第三十四景</span>
+          <h3 class="card-name">対談者名 × 対談者名</h3>
+          <p class="card-desc">対談のテーマや概要テキストがここに入ります。</p>
+          <a class="card-link" href="#">この景を見る →</a>
+        </div>
+      </article>
+
+      <article class="card" data-kei="35">
+        <div class="card-media">
+          <div class="card-img card-img--placeholder">
+            <div class="placeholder-wave"></div>
+            <div class="card-number">三十五</div>
+          </div>
+          <div class="card-video-badge">▶ 映像あり</div>
+        </div>
+        <div class="card-body">
+          <span class="card-kei">第三十五景</span>
+          <h3 class="card-name">対談者名 × 対談者名</h3>
+          <p class="card-desc">対談のテーマや概要テキストがここに入ります。</p>
+          <a class="card-link" href="#">この景を見る →</a>
+        </div>
+      </article>
+
+      <!-- Final card - featured -->
+      <article class="card card--final" data-kei="36">
+        <div class="card-media">
+          <div class="card-img card-img--placeholder card-img--final">
+            <div class="placeholder-wave"></div>
+            <div class="card-number card-number--final">三十六</div>
+          </div>
+          <div class="card-video-badge">▶ 映像あり</div>
+        </div>
+        <div class="card-body">
+          <span class="card-kei">第三十六景（結）</span>
+          <h3 class="card-name">対談者名 × 対談者名</h3>
+          <p class="card-desc">
+            三十六の対話が結びへ向かう。
+            北斎が見た夢の続きを、この地で問い直す最後の景。
+          </p>
+          <a class="card-link" href="#">この景を見る →</a>
+        </div>
+      </article>
+
+    </div><!-- /grid-container -->
+  </section>
+
+  <!-- Hokusai Section -->
+  <section class="hokusai-section" id="hokusai">
+    <div class="hokusai-inner">
+      <div class="hokusai-text">
+        <h2 class="section-title section-title--light">北斎と小布施</h2>
+        <p>
+          天保十四年から嘉永元年にかけて、北斎は四度小布施を訪れた。
+          豪商・高井鴻山の招きによって生まれた交流は、
+          北斎晩年の傑作群を小布施に刻んだ。
+        </p>
+        <p>
+          岩松院の「八方睨み鳳凰図」、上町・東町祭屋台天井絵——
+          これらは今も原位置に保存され、見る者の魂を揺さぶる。
+        </p>
+        <a class="btn-outline" href="https://hokusai-kan.com" target="_blank" rel="noopener">北斎館へ →</a>
+      </div>
+      <div class="hokusai-wave">
+        <svg viewBox="0 0 600 300" xmlns="http://www.w3.org/2000/svg" class="wave-svg">
+          <!-- Stylized Great Wave homage -->
+          <defs>
+            <clipPath id="waveClip">
+              <rect width="600" height="300"/>
+            </clipPath>
+          </defs>
+          <g clip-path="url(#waveClip)">
+            <!-- Sky -->
+            <rect width="600" height="300" fill="#0d2b45"/>
+            <!-- Mt Fuji silhouette -->
+            <polygon points="300,40 240,140 360,140" fill="#e8e0d0" opacity="0.6"/>
+            <polygon points="300,50 270,100 330,100" fill="white" opacity="0.4"/>
+            <!-- Large wave -->
+            <path d="M0,180 Q50,120 100,160 Q150,200 200,140 Q250,80 300,130 Q350,180 400,150 Q450,120 500,160 Q550,200 600,170 L600,300 L0,300Z"
+                  fill="#1a5276" opacity="0.9"/>
+            <!-- Wave crest foam -->
+            <path d="M0,180 Q30,150 60,165 Q90,180 100,160 Q110,140 130,155 Q160,175 200,140 Q220,115 250,130 Q275,145 300,130 Q330,112 360,135 Q390,158 400,150 Q420,140 450,155 Q480,170 500,160 Q525,148 560,165 Q580,178 600,170"
+                  fill="none" stroke="white" stroke-width="3" opacity="0.7"/>
+            <!-- Smaller waves -->
+            <path d="M0,220 Q75,200 150,215 Q225,230 300,210 Q375,190 450,210 Q525,230 600,215 L600,300 L0,300Z"
+                  fill="#154360" opacity="0.8"/>
+            <!-- Wave claws -->
+            <path d="M90,158 Q85,140 95,132 Q100,128 105,140" fill="white" opacity="0.6"/>
+            <path d="M195,138 Q190,120 200,112 Q205,108 210,120" fill="white" opacity="0.6"/>
+            <path d="M295,128 Q290,110 300,102 Q305,98 310,110" fill="white" opacity="0.6"/>
+            <path d="M395,148 Q390,130 400,122 Q405,118 410,130" fill="white" opacity="0.6"/>
+            <path d="M495,158 Q490,140 500,132 Q505,128 510,140" fill="white" opacity="0.6"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-wave"></div>
+    <div class="footer-inner">
+      <div class="footer-logo">
+        <span class="footer-kanji">小布施三十六景</span>
+        <span class="footer-en">OBUSE THIRTY-SIX VIEWS</span>
+      </div>
+      <nav class="footer-nav">
+        <a href="#gallery">三十六景</a>
+        <a href="#about">この企てについて</a>
+        <a href="#hokusai">北斎と小布施</a>
+        <a href="#contact">問い合わせ</a>
+      </nav>
+      <p class="footer-copy">&copy; 2026 小布施三十六景. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
